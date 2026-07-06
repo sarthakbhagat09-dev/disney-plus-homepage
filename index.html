@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disney+ | Stream Movies, Shows &amp; More</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Disney+ home">Disney<span class="logo__accent">+</span></a>
+      <a href="#login" class="link-muted">Log In</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <!-- Temporary cinematic placeholder (picsum.photos) — swap for the final hero export -->
+      <img
+        src="https://picsum.photos/seed/cinema-hero-banner/1600/900"
+        alt=""
+        class="hero__bg"
+        aria-hidden="true"
+      />
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__content">
+        <h1 id="hero-heading" class="visually-hidden">Disney+ streaming plans</h1>
+
+        <div class="badge-row">
+          <span class="badge">hulu | Disney+</span>
+          <span class="badge">hulu | Disney+ | ESPN+</span>
+        </div>
+
+        <div class="hero__cta">
+          <button type="button" class="btn btn--primary">Get Them Both</button>
+          <button type="button" class="btn btn--primary">Get All Three</button>
+        </div>
+
+        <p class="hero__disclaimer">
+          All of these and more streaming<br />
+          The Disney Bundle Duo includes Disney+ and Hulu (With Ads). Terms Apply.
+        </p>
+
+        <ul class="brand-row" aria-label="Included brands">
+          <li>Disney</li>
+          <li>Pixar</li>
+          <li>Marvel</li>
+          <li>Star Wars</li>
+          <li>National Geographic</li>
+        </ul>
+
+        <a href="#pricing" class="link-underline">View All Plan Options</a>
+      </div>
+    </section>
+
+    <!-- ===================== CONTENT CAROUSEL ===================== -->
+    <section class="carousel" aria-labelledby="carousel-heading">
+      <h2 id="carousel-heading" class="visually-hidden">Featured content</h2>
+      <div class="container">
+
+        <div class="tabs" role="tablist" aria-label="Content categories">
+          <button type="button" class="tab is-active" role="tab" aria-selected="true" data-tab="trending">Trending</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-tab="new">New on Disney+</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-tab="soon">Coming Soon</button>
+        </div>
+
+        <div class="content-grid" data-panel="trending" role="tabpanel">
+          <figure class="content-card">
+            <img src="assets/images/poster-wakanda-forever.svg" alt="Wakanda Forever" loading="lazy" />
+          </figure>
+          <figure class="content-card">
+            <img src="assets/images/poster-andor.svg" alt="Andor" loading="lazy" />
+          </figure>
+          <figure class="content-card">
+            <img src="assets/images/poster-turning-red.svg" alt="Turning Red" loading="lazy" />
+          </figure>
+          <figure class="content-card">
+            <img src="assets/images/poster-fire-of-love.svg" alt="Fire of Love" loading="lazy" />
+          </figure>
+          <figure class="content-card">
+            <img src="assets/images/poster-encanto.svg" alt="Encanto" loading="lazy" />
+            <figcaption class="content-card__badge">Disney</figcaption>
+          </figure>
+          <figure class="content-card">
+            <img src="assets/images/poster-zootopia.svg" alt="Zootopia" loading="lazy" />
+            <figcaption class="content-card__badge">Disney</figcaption>
+          </figure>
+        </div>
+
+        <div class="content-grid" data-panel="new" role="tabpanel" hidden>
+          <figure class="content-card">
+            <img src="assets/images/poster-andor.svg" alt="Andor" loading="lazy" />
+          </figure>
+          <figure class="content-card">
+            <img src="assets/images/poster-wakanda-forever.svg" alt="Wakanda Forever" loading="lazy" />
+          </figure>
+          <figure class="content-card">
+            <img src="assets/images/poster-encanto.svg" alt="Encanto" loading="lazy" />
+            <figcaption class="content-card__badge">Disney</figcaption>
+          </figure>
+        </div>
+
+        <div class="content-grid" data-panel="soon" role="tabpanel" hidden>
+          <figure class="content-card">
+            <img src="assets/images/poster-turning-red.svg" alt="Turning Red" loading="lazy" />
+          </figure>
+          <figure class="content-card">
+            <img src="assets/images/poster-zootopia.svg" alt="Zootopia" loading="lazy" />
+            <figcaption class="content-card__badge">Disney</figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container pricing__inner">
+
+        <div class="section-heading">
+          <h2 id="pricing-heading">Choose Your Plan</h2>
+          <p>Switch or cancel anytime.</p>
+        </div>
+
+        <div class="pill-toggle" role="tablist" aria-label="Plan group">
+          <button type="button" class="pill is-active" role="tab" aria-selected="true" data-group="bundle">Disney Bundle</button>
+          <button type="button" class="pill" role="tab" aria-selected="false" data-group="standalone">Disney+</button>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3>Duo Basic</h3>
+            <p class="pricing-card__tagline">With Ads</p>
+            <ul class="feature-list">
+              <li>
+                <svg class="icon-check" viewBox="0 0 15 13" aria-hidden="true"><path d="M2.13 6.62C1.65 6.13 0.85 6.13 0.37 6.62C-0.12 7.1 -0.12 7.9 0.37 8.38L4.12 12.13C4.63 12.65 5.46 12.62 5.94 12.07L14.69 2.07C15.15 1.55 15.09 0.76 14.57 0.31C14.05 -0.15 13.26 -0.09 12.81 0.43L4.94 9.42L2.13 6.62Z"/></svg>
+                Thousands of shows, movies, and Originals on Disney+ and Hulu
+              </li>
+            </ul>
+            <div class="pricing-card__footer">
+              <button type="button" class="btn btn--primary btn--block">Select</button>
+              <p class="pricing-card__price">$9.99/month*</p>
+            </div>
+          </article>
+
+          <article class="pricing-card">
+            <h3>Trio Basic</h3>
+            <p class="pricing-card__tagline">With Ads</p>
+            <ul class="feature-list">
+              <li>
+                <svg class="icon-check" viewBox="0 0 15 13" aria-hidden="true"><path d="M2.13 6.62C1.65 6.13 0.85 6.13 0.37 6.62C-0.12 7.1 -0.12 7.9 0.37 8.38L4.12 12.13C4.63 12.65 5.46 12.62 5.94 12.07L14.69 2.07C15.15 1.55 15.09 0.76 14.57 0.31C14.05 -0.15 13.26 -0.09 12.81 0.43L4.94 9.42L2.13 6.62Z"/></svg>
+                Thousands of shows, movies, and Originals on Disney+ and Hulu
+              </li>
+              <li>
+                <svg class="icon-check" viewBox="0 0 15 13" aria-hidden="true"><path d="M2.13 6.62C1.65 6.13 0.85 6.13 0.37 6.62C-0.12 7.1 -0.12 7.9 0.37 8.38L4.12 12.13C4.63 12.65 5.46 12.62 5.94 12.07L14.69 2.07C15.15 1.55 15.09 0.76 14.57 0.31C14.05 -0.15 13.26 -0.09 12.81 0.43L4.94 9.42L2.13 6.62Z"/></svg>
+                Live sports and Originals on ESPN+ (With Ads)
+              </li>
+            </ul>
+            <div class="pricing-card__footer">
+              <button type="button" class="btn btn--primary btn--block">Select</button>
+              <p class="pricing-card__price">$12.99/month*</p>
+            </div>
+          </article>
+
+          <article class="pricing-card">
+            <h3>Trio Premium</h3>
+            <p class="pricing-card__tagline">No Ads on Disney+ &amp; Hulu</p>
+            <ul class="feature-list">
+              <li>
+                <svg class="icon-check" viewBox="0 0 15 13" aria-hidden="true"><path d="M2.13 6.62C1.65 6.13 0.85 6.13 0.37 6.62C-0.12 7.1 -0.12 7.9 0.37 8.38L4.12 12.13C4.63 12.65 5.46 12.62 5.94 12.07L14.69 2.07C15.15 1.55 15.09 0.76 14.57 0.31C14.05 -0.15 13.26 -0.09 12.81 0.43L4.94 9.42L2.13 6.62Z"/></svg>
+                Thousands of shows, movies, and Originals on Disney+ and Hulu
+              </li>
+              <li>
+                <svg class="icon-check" viewBox="0 0 15 13" aria-hidden="true"><path d="M2.13 6.62C1.65 6.13 0.85 6.13 0.37 6.62C-0.12 7.1 -0.12 7.9 0.37 8.38L4.12 12.13C4.63 12.65 5.46 12.62 5.94 12.07L14.69 2.07C15.15 1.55 15.09 0.76 14.57 0.31C14.05 -0.15 13.26 -0.09 12.81 0.43L4.94 9.42L2.13 6.62Z"/></svg>
+                Live sports and Originals on ESPN+ (With Ads)
+              </li>
+              <li>
+                <svg class="icon-check" viewBox="0 0 15 13" aria-hidden="true"><path d="M2.13 6.62C1.65 6.13 0.85 6.13 0.37 6.62C-0.12 7.1 -0.12 7.9 0.37 8.38L4.12 12.13C4.63 12.65 5.46 12.62 5.94 12.07L14.69 2.07C15.15 1.55 15.09 0.76 14.57 0.31C14.05 -0.15 13.26 -0.09 12.81 0.43L4.94 9.42L2.13 6.62Z"/></svg>
+                Downloads to watch on-the-go
+              </li>
+            </ul>
+            <div class="pricing-card__footer">
+              <button type="button" class="btn btn--primary btn--block">Select</button>
+              <p class="pricing-card__price">$19.99/month*</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="fine-print">*Effective at the end of the billing period. Terms apply.</p>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURE SHOWCASE ===================== -->
+    <section class="feature-showcase" aria-labelledby="feature-heading">
+      <div class="container feature-showcase__inner">
+        <!-- Placeholder illustration — swap for a real multi-device streaming shot -->
+        <img
+          src="assets/images/feature-devices.svg"
+          alt="Disney+ shown across a laptop, tablet, and phone"
+          class="feature-showcase__image"
+          loading="lazy"
+        />
+        <div class="feature-showcase__copy">
+          <h2 id="feature-heading">Watch the way you want</h2>
+          <ul class="text-list">
+            <li>Host virtual movie nights with GroupWatch. Pause, rewind, and react with up to six friends. To invite or be invited to join GroupWatch, subscription is required.</li>
+            <li>Download any movie or series and watch it on the go.</li>
+            <li>Keep your family safe with easy parental controls.</li>
+            <li>An ever-growing range of titles in stunning 4K UHD and Dolby Atmos sound on compatible devices.</li>
+            <li>Stream on up to four devices at the same time.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BUNDLE PROMO ===================== -->
+    <section class="bundle-promo" aria-labelledby="bundle-heading">
+      <div class="container">
+        <div class="bundle-promo__panel">
+          <!-- Placeholder illustration — swap for a real cinematic bundle collage -->
+          <img
+            src="assets/images/bundle-banner.svg"
+            alt="Disney+, Hulu, and ESPN+ featured titles"
+            class="bundle-promo__image"
+            loading="lazy"
+          />
+          <div class="bundle-promo__copy">
+            <p class="bundle-promo__lead">Get your favorite stories, originals and live sports with Disney+, Hulu, and ESPN+</p>
+            <button type="button" class="btn btn--primary">Get All Three</button>
+            <p class="fine-print">Terms Apply.</p>
+            <p class="bundle-promo__services">hulu <span aria-hidden="true">|</span> Disney<span class="logo__accent">+</span> <span aria-hidden="true">|</span> ESPN+</p>
+            <h2 id="bundle-heading" class="bundle-promo__wordmark">DISNEY BUNDLE</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DEVICE COMPATIBILITY ===================== -->
+    <section class="devices" aria-labelledby="devices-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="devices-heading">Available on your favorite devices</h2>
+        </div>
+
+        <div class="device-grid">
+          <article class="device-card">
+            <img
+              src="assets/images/device-console.svg"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+            />
+            <h3>Game Consoles</h3>
+            <p>PS4, PS5, Xbox One, Xbox Series X, Xbox Series S</p>
+          </article>
+          <article class="device-card">
+            <img
+              src="assets/images/device-mobile.svg"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+            />
+            <h3>Mobile &amp; Tablet</h3>
+            <p>Amazon Fire Tablets, Android Phones &amp; Tablets, iPhone and iPad</p>
+          </article>
+          <article class="device-card">
+            <img
+              src="assets/images/device-computer.svg"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+            />
+            <h3>Computer</h3>
+            <p>Chrome OS, MacOS, Windows PC</p>
+          </article>
+          <article class="device-card">
+            <img
+              src="assets/images/device-tv.svg"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+            />
+            <h3>TV</h3>
+            <p>Amazon Fire TV, Android TV devices, AppleTV, Chromecast, LG TV, Roku, Samsung, Xfinity X1 &amp; Flex, Hisense, Panasonic</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-item">
+            <h3>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-1">
+                What is Disney+?
+                <svg class="icon-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-1" role="region" aria-labelledby="faq-1" hidden>
+              <p>Disney+ is the streaming home of your favorite stories from Disney, Pixar, Marvel, Star Wars, and National Geographic, plus The Simpsons and much more.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-2">
+                How much does Disney+ cost?
+                <svg class="icon-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-2" role="region" aria-labelledby="faq-2" hidden>
+              <p>Disney+ is available as a standalone service for a monthly or annual price, or as part of the Disney Bundle with Hulu and ESPN+.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-3">
+                What can I watch on Disney+?
+                <svg class="icon-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-3" role="region" aria-labelledby="faq-3" hidden>
+              <p>Enjoy exclusive originals, timeless classics, blockbuster movies, and thousands of episodes of your favorite shows from every corner of the Disney universe.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-4">
+                Where can I watch Disney+?
+                <svg class="icon-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-4" role="region" aria-labelledby="faq-4" hidden>
+              <p>Watch on your favorite devices, including smart TVs, streaming media players, mobile devices, and game consoles.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-5">
+                What's included on the Disney+ plans with and without ads?
+                <svg class="icon-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-5" role="region" aria-labelledby="faq-5" hidden>
+              <p>The ad-supported plan includes limited commercial interruptions during shows and movies. The no-ads plan removes commercials entirely, with a few exceptions.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-6">
+                What is the Disney Bundle?
+                <svg class="icon-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-6" role="region" aria-labelledby="faq-6" hidden>
+              <p>The Disney Bundle combines Disney+, Hulu, and ESPN+ into a single subscription so you can stream them all for one low price.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo" aria-label="Disney+ home">Disney<span class="logo__accent">+</span></a>
+
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#">Subscriber Agreement</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Your California Privacy Rights</a></li>
+          <li><a href="#">Do Not Sell My Personal Information</a></li>
+          <li><a href="#">Children's Online Privacy Policy</a></li>
+          <li><a href="#">Closed Captioning</a></li>
+          <li><a href="#">Interest-Based Ads</a></li>
+          <li><a href="#">Supported Devices</a></li>
+          <li><a href="#">Help</a></li>
+          <li><a href="#">Gift Disney+</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Disney+ Partner Program</a></li>
+          <li><a href="#">Disney Bundle</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="lang-select">
+        <svg class="icon-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M3 12H21M12 3C14.5 5.5 15.75 8.5 15.75 12C15.75 15.5 14.5 18.5 12 21C9.5 18.5 8.25 15.5 8.25 12C8.25 8.5 9.5 5.5 12 3Z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+        <span>English</span>
+        <svg class="icon-chevron" viewBox="0 0 14 7" aria-hidden="true"><path d="M12.19 0.17C12.4 -0.06 12.75 -0.08 13 0.12C13.26 0.32 13.29 0.66 13.04 0.93L7.04 6.71C6.81 6.92 6.46 6.92 6.19 6.71L0.23 0.93C-0.02 0.66 0.01 0.32 0.29 0.12C0.54 -0.08 0.89 -0.06 1.09 0.17L6.64 5.21L12.19 0.17Z" fill="currentColor"/></svg>
+      </button>
+
+      <p class="fine-print footer__legal">Content and platform availability may vary by region. &copy; Disney. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
